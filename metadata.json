@@ -1,0 +1,6 @@
+{
+  "name": "Đêm An Lành",
+  "description": "Website thiệp Giáng sinh tương tác với mini-game hứng quà, lời chúc cá nhân hóa và phiếu quà tặng bất ngờ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
